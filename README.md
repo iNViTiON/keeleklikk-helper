@@ -43,7 +43,7 @@ So I wrote this. Press a number to choose the answer with that number. Press a k
 ## Install
 
 1. Get a userscript manager for your browser, for example [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
-2. Open the script file: [`keeleklikk-helper.user.js`](https://github.com/YOUR-USERNAME/keeleklikk-helper/raw/main/keeleklikk-helper.user.js). Your manager should offer to install it. Confirm.
+2. Open the script file: [`keeleklikk-helper.user.js`](https://github.com/iNViTiON/keeleklikk-helper/raw/main/keeleklikk-helper.user.js). Your manager should offer to install it. Confirm.
 3. Open any lesson step on Keeleklikk. The "⌨ Keys" bar appears at the bottom.
 
 That's all. It runs only on Keeleklikk lesson pages and doesn't send anything anywhere. Your only stored setting is whether the pane is collapsed.
