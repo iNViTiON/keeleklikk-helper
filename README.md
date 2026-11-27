@@ -48,9 +48,14 @@ So I wrote this. Press a number to choose the answer with that number. Press a k
 
 That's all. It runs only on Keeleklikk lesson pages and doesn't send anything anywhere. Your only stored setting is whether the pane is collapsed.
 
-### On a phone
+### On a phone or tablet
 
-Use a mobile browser that supports userscript managers (for example Firefox for Android with Violentmonkey or Tampermonkey). The pane starts collapsed; tap **⌨ Keys** to open it and tap the buttons. I built this mostly for the keyboard, so the phone side is the less-tested part. Bug reports welcome.
+The pane starts collapsed on touch screens; tap **⌨ Keys** to open it and tap the buttons. I built this mostly for the keyboard, so touch is the less-tested part. Bug reports welcome.
+
+- **iPad / iPhone (Safari):** install the free [Userscripts](https://apps.apple.com/us/app/userscripts/id1463298887) app, turn it on under Settings → Apps → Safari → Extensions, then open the script link above in Safari and install it. A Bluetooth or Magic Keyboard gives you all the hotkeys. Other iOS browsers can't run userscripts.
+- **Android:** Firefox with Violentmonkey or Tampermonkey.
+
+The iPad route is untested so far. If a key or button does nothing there, please open an issue with the step number.
 
 ## Tips
 

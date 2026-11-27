@@ -2,10 +2,11 @@
 // @name         Keeleklikk Helper (A1/A2)
 // @namespace    keeleklikk-helper
 // @license      MIT
-// @version      0.1.3
+// @version      0.1.4
 // @description  Hotkeys + a docked key/control pane for the Keeleklikk A-course (all chapters).
 // @match        https://www.keeleklikk.ee/*/A/lesson/*
 // @run-at       document-idle
+// @inject-into  page
 // @grant        unsafeWindow
 // @grant        GM_getValue
 // @grant        GM_setValue
